@@ -174,7 +174,7 @@ To get started with rainstorm-g33, follow these steps:
 ### Clone the Repository
 ```
 git clone <your-repo-url>
-cd rainstorm-g33
+cd rainstorm
 ```
 
 ### Installation & Setup
