@@ -1,4 +1,4 @@
-# RainStorm - Group 33
+# RainStorm
 
 ## Overview
 RainStorm is a distributed stream processing system built on top of a hybrid distributed file system (HyDFS). Inspired by Apache Spark, Apache Flink, and HDFS/Cassandra design principles, RainStorm provides fault-tolerant, scalable stream processing with exactly-once semantics. The implementation is in Go and is intended to run across multiple VMs. The project combines three coordinated subsystems:
