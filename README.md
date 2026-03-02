@@ -3,7 +3,7 @@
 ## Overview
 RainStorm is a distributed stream processing system built on top of a [hybrid distributed file system (HyDFS)](https://github.com/sjsj0/Distributed-System---HyDFS). Inspired by Apache Spark, Apache Flink, and HDFS/Cassandra design principles, RainStorm provides fault-tolerant, scalable stream processing with exactly-once semantics. The implementation is in Go and is intended to run across multiple VMs. The project combines three coordinated subsystems:
 
-- A membership and failure-detection subsystem that provides dynamic group membership, protocol switching, and an HTTP admin interface.
+- A membership and [failure-detection subsystem](https://github.com/sjsj0/Failure-Detector) that provides dynamic group membership, protocol switching, and an HTTP admin interface.
 - A HyDFS storage and routing subsystem that stores logical files as manifests + chunked data, uses a consistent-hash ring for replica placement, and performs re-replication and GC when the ring changes.
 - A RainStorm stream processing engine with leader-based orchestration, worker agents for distributed task execution, and support for stateful operators with exactly-once processing guarantees.
 
